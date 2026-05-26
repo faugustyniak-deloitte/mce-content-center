@@ -1,0 +1,1 @@
+# mce-content-center
